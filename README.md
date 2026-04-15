@@ -24,4 +24,4 @@ Activer GitHub Pages :
 
 ## Contact
 
-📧 contact@arabickids.app
+📧 hsr.consultin.pro@gmail.com
