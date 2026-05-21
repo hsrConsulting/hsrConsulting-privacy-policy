@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Politique de confidentialité de l'application mobile Halal Scan.">
+    <meta name="robots" content="index, follow">
+    <title>Politique de confidentialité — Halal Scan</title>
+    <style>
+        :root {
+            --primary: #15803d;
+            --text: #1f2937;
+            --muted: #6b7280;
+            --bg: #ffffff;
+            --bg-alt: #f9fafb;
+            --border: #e5e7eb;
+            --link: #15803d;
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--bg);
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 32px 20px 80px;
+        }
+        header {
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 16px;
+            margin-bottom: 32px;
+        }
+        h1 {
+            color: var(--primary);
+            margin: 0 0 8px;
+            font-size: 1.9em;
+        }
+        h2 {
+            color: var(--primary);
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 6px;
+            margin-top: 36px;
+            font-size: 1.3em;
+        }
+        h3 {
+            color: var(--text);
+            margin-top: 24px;
+            font-size: 1.05em;
+        }
+        .meta {
+            color: var(--muted);
+            font-size: 0.9em;
+            margin: 0;
+        }
+        .lang-switch {
+            text-align: right;
+            font-size: 0.9em;
+            margin-bottom: 12px;
+        }
+        .lang-switch a {
+            color: var(--muted);
+            text-decoration: none;
+            margin-left: 12px;
+        }
+        .lang-switch a.active {
+            color: var(--primary);
+            font-weight: 600;
+        }
+        a { color: var(--link); }
+        a:hover { text-decoration: underline; }
+        ul, ol { padding-left: 22px; }
+        li { margin-bottom: 6px; }
+        code {
+            background: var(--bg-alt);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.92em;
+            color: #be123c;
+        }
+        .callout {
+            background: var(--bg-alt);
+            border-left: 4px solid var(--primary);
+            padding: 14px 18px;
+            margin: 18px 0;
+            border-radius: 4px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            font-size: 0.92em;
+        }
+        th, td {
+            border: 1px solid var(--border);
+            padding: 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background: var(--bg-alt);
+            font-weight: 600;
+        }
+        footer {
+            margin-top: 48px;
+            padding-top: 18px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.85em;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="lang-switch">
+        <a href="index.html" class="active">Français</a>
+        <a href="en.html">English</a>
+    </div>
+
+    <header>
+        <h1>Politique de confidentialité — Halal Scan</h1>
+        <p class="meta">Dernière mise à jour : 21 mai 2026 • Version 1.0</p>
+    </header>
+
+    <div class="callout">
+        <strong>En résumé :</strong> Halal Scan ne crée pas de compte, ne collecte pas votre identité,
+        et ne transmet aucune donnée personnelle à un serveur. La caméra et les images
+        d'étiquettes sont traitées <strong>localement</strong> sur votre téléphone. Les seules données
+        envoyées sur Internet sont (1) les codes-barres que vous scannez, à l'API publique
+        Open Food Facts pour récupérer la fiche produit, et (2) les requêtes publicitaires
+        AdMob — soumises à votre consentement explicite via le formulaire RGPD.
+    </div>
+
+    <h2>1. Qui sommes-nous</h2>
+    <p>
+        Halal Scan est édité par <strong>hsr Consulting</strong>, éditeur indépendant.
+        Pour toute question relative à la présente politique :
+        <a href="mailto:hsr.consultin.pro@gmail.com">hsr.consultin.pro@gmail.com</a>.
+    </p>
+
+    <h2>2. Données collectées et finalités</h2>
+
+    <h3>2.1 Permissions Android demandées</h3>
+    <table>
+        <thead>
+            <tr><th>Permission</th><th>Pourquoi</th><th>Traitement</th></tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><code>CAMERA</code></td>
+                <td>Scan des codes-barres et reconnaissance optique (OCR) des listes d'ingrédients.</td>
+                <td><strong>Local uniquement.</strong> Aucune image ni vidéo n'est enregistrée ni transmise.</td>
+            </tr>
+            <tr>
+                <td><code>INTERNET</code></td>
+                <td>Récupérer la fiche produit Open Food Facts si le produit est absent de la base locale ; afficher des publicités AdMob.</td>
+                <td>Voir §3 (sous-traitants) et §4 (publicité).</td>
+            </tr>
+            <tr>
+                <td><code>POST_NOTIFICATIONS</code></td>
+                <td>Vous notifier lorsqu'un mot-clé d'alerte personnalisé est détecté dans un produit scanné.</td>
+                <td>Notifications locales générées par l'appareil. Aucune donnée transmise.</td>
+            </tr>
+            <tr>
+                <td><code>VIBRATE</code></td>
+                <td>Retour haptique lors d'un scan réussi.</td>
+                <td>Local uniquement.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>2.2 Données stockées localement sur votre appareil</h3>
+    <p>
+        L'application utilise une base SQLite locale (Room) et un fichier de préférences
+        (DataStore) pour conserver, <strong>sans jamais quitter votre téléphone</strong> :
+    </p>
+    <ul>
+        <li>L'historique des produits scannés (codes-barres et dates)</li>
+        <li>Vos favoris</li>
+        <li>Les mots-clés d'alerte que vous avez définis</li>
+        <li>Les fiches produits récupérées depuis Open Food Facts (cache offline)</li>
+        <li>L'horodatage de déblocage de la recherche avancée (24h après visionnage d'une publicité récompensée)</li>
+        <li>Vos préférences d'onboarding et de consentement</li>
+    </ul>
+    <p>
+        Désinstaller l'application supprime l'ensemble de ces données.
+    </p>
+
+    <h2>3. Sous-traitants et transferts</h2>
+
+    <h3>3.1 Open Food Facts</h3>
+    <p>
+        Lorsque vous scannez un code-barres absent de la base locale, l'application envoie
+        ce code-barres à l'API publique d'<a href="https://world.openfoodfacts.org/" target="_blank" rel="noopener">Open Food Facts</a>
+        (association à but non lucratif, France) afin de récupérer la fiche produit.
+        Aucun identifiant utilisateur n'est joint à la requête.
+    </p>
+    <p>
+        Politique de confidentialité Open Food Facts :
+        <a href="https://world.openfoodfacts.org/cgu" target="_blank" rel="noopener">world.openfoodfacts.org/cgu</a>.
+    </p>
+
+    <h3>3.2 Google AdMob</h3>
+    <p>
+        L'application monétise via Google AdMob (Google LLC). AdMob peut collecter :
+    </p>
+    <ul>
+        <li>Identifiant publicitaire Android (réinitialisable depuis les réglages système)</li>
+        <li>Adresse IP, type d'appareil, version Android</li>
+        <li>Interactions avec les publicités (impressions, clics)</li>
+        <li>Données de diagnostic non personnellement identifiables</li>
+    </ul>
+    <p>
+        Politique de confidentialité Google :
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.
+        Utilisation des données par AdMob :
+        <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">support.google.com/admob/answer/6128543</a>.
+    </p>
+
+    <h2>4. Publicité et consentement RGPD</h2>
+    <p>
+        Halal Scan utilise le SDK <strong>Google User Messaging Platform (UMP)</strong> pour collecter
+        votre consentement avant toute requête publicitaire dans l'Espace économique européen
+        et au Royaume-Uni. Au premier lancement (ou après réinitialisation), un formulaire
+        de consentement s'affiche. Vous pouvez choisir entre :
+    </p>
+    <ul>
+        <li><strong>Publicités personnalisées</strong> : utilisent votre identifiant publicitaire et vos centres d'intérêt</li>
+        <li><strong>Publicités non personnalisées</strong> : basées uniquement sur le contexte (pays, langue)</li>
+        <li><strong>Refuser tout</strong> : aucune publicité n'est chargée</li>
+    </ul>
+    <p>
+        Vous pouvez modifier votre choix à tout moment depuis l'application :
+        <strong>Réglages → Alertes → Confidentialité (publicités)</strong>.
+        (Le bouton n'est visible que si le consentement est requis pour votre région.)
+    </p>
+
+    <h2>5. Données que nous ne collectons pas</h2>
+    <ul>
+        <li>Pas de compte utilisateur, pas de mot de passe</li>
+        <li>Pas de nom, email, numéro de téléphone, adresse</li>
+        <li>Pas de géolocalisation</li>
+        <li>Pas de carnet de contacts, microphone, SMS</li>
+        <li>Pas de tracking analytics tiers (Firebase Analytics, etc.)</li>
+        <li>Aucune photo ni vidéo enregistrée — la caméra n'est utilisée que pour l'analyse temps réel des codes-barres et étiquettes</li>
+    </ul>
+
+    <h2>6. Vos droits (RGPD)</h2>
+    <p>
+        Conformément au Règlement général sur la protection des données (UE 2016/679),
+        vous disposez des droits suivants :
+    </p>
+    <ul>
+        <li><strong>Accès, rectification, effacement</strong> : toutes les données étant stockées
+            localement sur votre téléphone, vous y avez accès direct depuis l'application
+            (historique, favoris, alertes) et pouvez les supprimer à tout moment.
+            La désinstallation efface l'intégralité des données.</li>
+        <li><strong>Retrait du consentement publicitaire</strong> : via le bouton « Confidentialité (publicités) »
+            dans les réglages, qui réouvre le formulaire UMP.</li>
+        <li><strong>Réinitialisation de l'identifiant publicitaire</strong> :
+            depuis les réglages Android (<em>Paramètres → Confidentialité → Annonces</em>).</li>
+        <li><strong>Réclamation</strong> : auprès de la CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener">cnil.fr</a>)
+            ou de l'autorité de protection des données de votre pays.</li>
+    </ul>
+
+    <h2>7. Sécurité</h2>
+    <p>
+        Les données stockées localement sont protégées par le sandbox applicatif Android
+        (chaque application n'accède qu'à ses propres données). Les communications avec
+        Open Food Facts et AdMob sont chiffrées en HTTPS (TLS 1.2+).
+    </p>
+
+    <h2>8. Mineurs</h2>
+    <p>
+        L'application s'adresse à un public de 13 ans et plus. Nous ne ciblons pas
+        sciemment les enfants de moins de 13 ans (paramètre <code>tagForUnderAgeOfConsent = false</code>
+        transmis à UMP et AdMob).
+    </p>
+
+    <h2>9. Modifications de la politique</h2>
+    <p>
+        Cette politique peut être mise à jour pour refléter des évolutions de l'application
+        ou de la réglementation. La date de dernière mise à jour figure en haut de la page.
+        En cas de changement substantiel, une notification sera affichée dans l'application.
+    </p>
+
+    <h2>10. Contact</h2>
+    <p>
+        Pour toute question, demande d'exercice de vos droits, ou signalement :
+        <br>
+        <strong>hsr Consulting</strong>
+        <br>
+        <a href="mailto:hsr.consultin.pro@gmail.com">hsr.consultin.pro@gmail.com</a>
+    </p>
+
+    <footer>
+        © 2026 hsr Consulting — Halal Scan
+    </footer>
+</div>
+</body>
+</html>
